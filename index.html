@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sainath Institute of Medical Sciences | SIMS – Anantapur</title>
+  <meta name="description" content="Sainath Institute of Medical Sciences (SIMS) – Anantapur's leading multispecialty hospital. 500+ doctors, 30+ specialties, 24/7 emergency. Book an appointment today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       TOP BAR
+  ================================================ -->
+  <div class="top-bar" id="topBar">
+    <div class="top-bar-inner">
+      <div class="top-bar-left">
+        <a href="tel:+918184945555">
+          <i class="fas fa-phone"></i> +91 81849 45555
+        </a>
+        <a href="https://wa.me/918184945555" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="#patient-portal">
+          <i class="fas fa-user-circle"></i> Patient Portal
+        </a>
+        <a href="#home-care">
+          <i class="fas fa-home"></i> Home Care
+        </a>
+      </div>
+      <div class="top-bar-center">
+        <div class="top-search">
+          <i class="fas fa-search"></i>
+          <input type="text" id="topSearchInput" placeholder="Find Doctors" />
+        </div>
+      </div>
+      <div class="top-bar-right">
+        <select class="lang-select" id="langSelect">
+          <option>English</option>
+          <option>తెలుగు</option>
+          <option>हिन्दी</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================
+       NAVBAR
+  ================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo" id="logoLink">
+        <img src="sims-logo.jpeg" alt="Sainath Institute of Medical Sciences" class="logo-img" id="simsLogoImg">
+      </a>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li class="has-dropdown">
+          <a href="#">Find a Doctor <i class="fas fa-chevron-down"></i></a>
+          <ul class="sub-menu">
+            <li><a href="#doctors">All Doctors</a></li>
+            <li><a href="#specialties">By Speciality</a></li>
+            <li><a href="#departments">By Department</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">Find a Hospital <i class="fas fa-chevron-down"></i></a>
+          <ul class="sub-menu">
+            <li><a href="#branches">Anantapur Main</a></li>
+            <li><a href="#branches">Branch Locations</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">Specialties <i class="fas fa-chevron-down"></i></a>
+          <ul class="sub-menu">
+            <li><a href="#coe">Cardiology</a></li>
+            <li><a href="#coe">Neuro Sciences</a></li>
+            <li><a href="#coe">Orthopedics</a></li>
+            <li><a href="#coe">Oncology</a></li>
+            <li><a href="#coe">Gastroenterology</a></li>
+            <li><a href="#coe">View All Specialties</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">Services <i class="fas fa-chevron-down"></i></a>
+          <ul class="sub-menu">
+            <li><a href="#checkups">Health Checkups</a></li>
+            <li><a href="#emergency">Emergency Care</a></li>
+            <li><a href="#diagnostics">Diagnostics</a></li>
+            <li><a href="#home-care">Home Care</a></li>
+            <li><a href="#pharmacy">Pharmacy</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">For Patients <i class="fas fa-chevron-down"></i></a>
+          <ul class="sub-menu">
+            <li><a href="#appointment">Book Appointment</a></li>
+            <li><a href="#reports">View Reports</a></li>
+            <li><a href="#insurance">Insurance</a></li>
+            <li><a href="#faq">FAQs</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">About <i class="fas fa-chevron-down"></i></a>
+          <ul class="sub-menu">
+            <li><a href="#about">About SIMS</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#careers">Careers</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </li>
+        <li><a href="#home-care">Home Care</a></li>
+      </ul>
+
+      <!-- Book CTA -->
+      <a href="#appointment" class="btn-book" id="btnBook">Book An Appointment</a>
+    </div>
+  </nav>
+
+  <!-- ================================================
+       HERO SECTION (Light Blue BG, centered content)
+  ================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1 class="hero-h1">Find &amp; Book the Right Doctor Near You</h1>
+
+      <!-- Search Bar - exactly like Medicover -->
+      <div class="hero-search" id="heroSearch">
+        <div class="search-field-wrap">
+          <select id="locationSelect" class="search-select">
+            <option value="">Hospital Location</option>
+            <option>Anantapur Main Campus</option>
+            <option>Anantapur City Branch</option>
+            <option>Dharmavaram</option>
+            <option>Guntakal</option>
+            <option>Kadapa</option>
+          </select>
+          <span class="dropdown-arrow"><i class="fas fa-chevron-down"></i></span>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field-wrap">
+          <select id="specialtySelect" class="search-select">
+            <option value="">Doctor Specialty</option>
+            <option>Cardiology</option>
+            <option>Cardiothoracic Surgery</option>
+            <option>Neuro Sciences</option>
+            <option>Gastroenterology</option>
+            <option>Orthopedics</option>
+            <option>Oncology</option>
+            <option>Gynecology &amp; Obstetrics</option>
+            <option>Pediatrics</option>
+            <option>Urology</option>
+            <option>Nephrology</option>
+            <option>Pulmonology</option>
+            <option>ENT</option>
+            <option>Ophthalmology</option>
+            <option>Dermatology</option>
+          </select>
+          <span class="dropdown-arrow"><i class="fas fa-chevron-down"></i></span>
+        </div>
+        <button class="search-orange-btn" id="heroSearchBtn" aria-label="Search">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+
+      <!-- Stats line below search -->
+      <p class="hero-stats-line">500+ Doctors &nbsp;|&nbsp; 30+ Specialties &nbsp;|&nbsp; 24/7 Emergency Care</p>
+    </div>
+
+    <!-- Quick Action Cards -->
+    <div class="quick-actions-row" id="quickActions">
+      <a href="#doctors" class="qa-card" id="qa-doctors">
+        <div class="qa-icon">
+          <img src="https://www.medicoverhospitals.in/images2/icons/doctors-icon.svg" alt="Find Doctors" loading="lazy">
+        </div>
+        <span>Find Doctors</span>
+      </a>
+      <a href="#appointment" class="qa-card" id="qa-appt">
+        <div class="qa-icon">
+          <img src="https://www.medicoverhospitals.in/images2/icons/book-appointment-icon.svg" alt="Book Appointment" loading="lazy">
+        </div>
+        <span>Book Appointment</span>
+      </a>
+      <a href="#checkups" class="qa-card" id="qa-checkup">
+        <div class="qa-icon">
+          <img src="https://www.medicoverhospitals.in/images2/icons/health-checkups.svg" alt="Health Checkups" loading="lazy">
+        </div>
+        <span>Health Checkups</span>
+      </a>
+      <a href="#branches" class="qa-card" id="qa-hospitals">
+        <div class="qa-icon">
+          <img src="https://www.medicoverhospitals.in/images2/icons/hospital-icon.svg" alt="Our Hospitals" loading="lazy">
+        </div>
+        <span>Our Hospitals</span>
+      </a>
+      <a href="#opinion" class="qa-card" id="qa-opinion">
+        <div class="qa-icon">
+          <img src="https://www.medicoverhospitals.in/images2/icons/second-opinion.svg" alt="Get Second Opinion" loading="lazy">
+        </div>
+        <span>Get Second Opinion</span>
+      </a>
+      <a href="#international" class="qa-card" id="qa-intl">
+        <div class="qa-icon">
+          <img src="https://www.medicoverhospitals.in/images2/icons/international-patients.svg" alt="International Care" loading="lazy">
+        </div>
+        <span>International Care</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CENTER OF EXCELLENCE  (Split: Blue left | White right)
+  ================================================ -->
+  <section class="coe-section" id="coe">
+    <div class="coe-left">
+      <h2 class="coe-title">Center of Excellence</h2>
+      <div class="coe-grid" id="coeGrid">
+        <a href="#" class="coe-card" id="coe-cardiology">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/center/cardiology-icon.svg" alt="Cardiology"></div>
+          <span>Cardiology</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-cardiothoracic">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/center/cardiothoracic-icon.svg" alt="Cardiothoracic"></div>
+          <span>Cardiothoracic</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-neuro">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/neuro-science.svg" alt="Neuro Sciences"></div>
+          <span>Neuro Sciences</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-gastro">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/center/gastroenterology-speciality-icon.svg" alt="Gastroenterology"></div>
+          <span>Gastroenterology</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-nephro">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/center/nephrology-icon.svg" alt="Nephrology"></div>
+          <span>Nephrology</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-onco">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/center/oncology-icon.svg" alt="Oncology"></div>
+          <span>Oncology</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-emergency">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/criticalcare.svg" alt="Emergency & Critical Care"></div>
+          <span>Emergency &amp; Critical Care</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-urology">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/urology-speciality.svg" alt="Urology"></div>
+          <span>Urology</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-organ">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/organ-transplantation.svg" alt="Organ Transplantation"></div>
+          <span>Organ Transplantation</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-ortho">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/orthopedics-speciality.svg" alt="Orthopedics"></div>
+          <span>Orthopedics</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-robotic">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/robotic-surgery.webp" alt="Robotic Surgery"></div>
+          <span>Robotic Surgery</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-obstetric">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/gynecology-speciality.svg" alt="Obstetric & Gynecology"></div>
+          <span>Obstetric &amp; Gynecology</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-plastic">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/plastic-surgery-speciality.webp" alt="Plastic Surgery"></div>
+          <span>Plastic Surgery</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-rheuma">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/rheumatology.svg" alt="Rheumatology"></div>
+          <span>Rheumatology</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-neurology">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/neurology-speciality.webp" alt="Neurology"></div>
+          <span>Neurology</span>
+        </a>
+        <a href="#" class="coe-card" id="coe-general">
+          <div class="coe-icon"><img src="https://www.medicoverhospitals.in/images/specialties-icons/general-surgery-speciality.svg" alt="General Surgery"></div>
+          <span>General Surgery</span>
+        </a>
+      </div>
+      <div class="coe-view-more-wrap">
+        <a href="#" class="coe-view-more-btn" id="coeViewAll">View More</a>
+      </div>
+    </div>
+
+    <div class="coe-right">
+      <!-- Tab buttons: Women & Child | Fertility -->
+      <div class="coe-right-tabs">
+        <button class="coe-tab active" id="tabWomen" data-tab="women">
+          <span class="tab-icon"><i class="fas fa-female"></i></span>
+          Women &amp; Child
+        </button>
+        <button class="coe-tab" id="tabFertility" data-tab="fertility">
+          <span class="tab-icon tab-icon-sm"><i class="fas fa-baby"></i></span>
+          Fertility
+        </button>
+      </div>
+
+      <!-- Women & Child Content -->
+      <div class="coe-tab-content active" id="content-women">
+        <div class="right-cards-grid">
+          <a href="#" class="right-card" id="rc-gynec">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-gynecology.webp" alt="Gynecology"></div>
+            <span>Gynecology</span>
+          </a>
+          <a href="#" class="right-card" id="rc-obstetrics">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-obstetrics.webp" alt="Obstetrics"></div>
+            <span>Obstetrics</span>
+          </a>
+          <a href="#" class="right-card" id="rc-pregnancy">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-pregnancy-delivery.webp" alt="Pregnancy Delivery"></div>
+            <span>Pregnancy Delivery</span>
+          </a>
+          <a href="#" class="right-card" id="rc-childcare">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-child-care.webp" alt="Child Care"></div>
+            <span>Child Care</span>
+          </a>
+          <a href="#" class="right-card" id="rc-nicu">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/images/icon/wc-nicu.svg" alt="NICU"></div>
+            <span>NICU</span>
+          </a>
+          <a href="#" class="right-card" id="rc-immunization">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-child-immunization.webp" alt="Child Immunization"></div>
+            <span>Child Immunization</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Fertility Content -->
+      <div class="coe-tab-content" id="content-fertility">
+        <div class="right-cards-grid">
+          <a href="#" class="right-card" id="rc-ovulation">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-fertility-ovulation-induction.webp" alt="Ovulation Induction"></div>
+            <span>Ovulation Induction</span>
+          </a>
+          <a href="#" class="right-card" id="rc-infertility">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-fertility-infertility.webp" alt="Infertility"></div>
+            <span>Infertility</span>
+          </a>
+          <a href="#" class="right-card" id="rc-iui">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-fertility-iui-treatment.webp" alt="IUI Treatment"></div>
+            <span>IUI Treatment</span>
+          </a>
+          <a href="#" class="right-card" id="rc-icsi">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-fertility-icsi-treatment.webp" alt="ICSI Treatment"></div>
+            <span>ICSI Treatment</span>
+          </a>
+          <a href="#" class="right-card" id="rc-ivf">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-fertility-ivf-treatment.webp" alt="IVF Treatment"></div>
+            <span>IVF Treatment</span>
+          </a>
+          <a href="#" class="right-card" id="rc-preservation">
+            <div class="right-card-icon"><img src="https://www.medicoverhospitals.in/woman-and-child/images/wc-fertility-preservation.webp" alt="Fertility Preservation"></div>
+            <span>Fertility Preservation</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       ABOUT SECTION – "Bringing World-Class Healthcare"
+       (Text left, two images right)
+  ================================================ -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2 class="about-heading">Bringing World-Class Healthcare Standards To Anantapur</h2>
+        <p class="about-para">Sainath Institute of Medical Sciences is the leading Multispecialty Hospital chain in the region. It is one of the most respected healthcare providers in Andhra Pradesh with a significant presence in the area. SIMS provides a broad spectrum of healthcare services and has an extensive network of clinics, hospitals, specialty care facilities, Fertility Centers, and diagnostic labs.</p>
+        <p class="about-para">SIMS is spread across Anantapur, Kurnool, and the surrounding districts, treating thousands of patients every year with a clear focus on raising the standards of healthcare. It has renowned medical teams who work with the greatest technologies and evidence-based protocols which offer the most comprehensive treatment across all specialties of medicine.</p>
+        <div class="about-bottom">
+          <div class="about-exp">
+            <span class="exp-number">25+</span>
+            <span class="exp-label">Years<br>Experience</span>
+          </div>
+          <div class="about-divider"></div>
+          <div class="about-call">
+            <p class="call-label">Call to ask any Questions</p>
+            <a href="tel:+918184945555" class="call-number">+91 81849 45555</a>
+          </div>
+        </div>
+      </div>
+      <div class="about-images">
+        <div class="about-img-card about-img-left">
+          <img src="assets/hero-banner.jpg" alt="SIMS Hospital – Advanced Medical Equipment" />
+        </div>
+        <div class="about-img-card about-img-right">
+          <img src="assets/doctors-team.jpg" alt="SIMS Hospital – Expert Medical Team" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FULL-WIDTH STATS BAR (Dark Blue)
+  ================================================ -->
+  <section class="stats-bar" id="statsBar">
+    <div class="stats-inner">
+      <div class="stat-item" id="stat-hospitals">
+        <div class="stat-icon"><i class="fas fa-hospital"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-lbl">Hospitals</span>
+        </div>
+      </div>
+      <div class="stat-item" id="stat-cities">
+        <div class="stat-icon"><i class="fas fa-city"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-lbl">Cities</span>
+        </div>
+      </div>
+      <div class="stat-item" id="stat-beds">
+        <div class="stat-icon"><i class="fas fa-bed"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="500">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-lbl">Beds</span>
+        </div>
+      </div>
+      <div class="stat-item" id="stat-icu">
+        <div class="stat-icon"><i class="fas fa-procedures"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="80">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-lbl">ICU Beds</span>
+        </div>
+      </div>
+      <div class="stat-item" id="stat-labs">
+        <div class="stat-icon"><i class="fas fa-flask"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="10">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-lbl">Cath Labs</span>
+        </div>
+      </div>
+      <div class="stat-item" id="stat-patients">
+        <div class="stat-icon"><i class="fas fa-users"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-unit">L+</span>
+          <span class="stat-lbl">Patients Treated</span>
+        </div>
+      </div>
+      <div class="stat-item" id="stat-doctors">
+        <div class="stat-icon"><i class="fas fa-user-md"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="500">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-lbl">Doctors</span>
+        </div>
+      </div>
+      <div class="stat-item" id="stat-surgeries">
+        <div class="stat-icon"><i class="fas fa-cut"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="10000">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-lbl">Surgeries</span>
+        </div>
+      </div>
+      <div class="stat-item" id="stat-ot">
+        <div class="stat-icon"><i class="fas fa-clinic-medical"></i></div>
+        <div class="stat-info">
+          <span class="stat-num" data-target="20">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-lbl">Operation Theatres</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FIND A HOSPITAL (3-column grid like Medicover)
+  ================================================ -->
+  <section class="hospitals-section" id="branches">
+    <div class="hospitals-inner">
+      <div class="hospitals-header">
+        <h2 class="sec-title">Find a SIMS Hospital Near You</h2>
+        <a href="#branches" class="btn-orange" id="exploreLocations">EXPLORE ALL LOCATIONS</a>
+      </div>
+      <div class="hospitals-grid">
+        <div class="hospital-card" id="hcard-main">
+          <div class="hospital-img">
+            <img src="assets/hero-banner.jpg" alt="SIMS - Anantapur Main Campus" />
+          </div>
+          <div class="hospital-card-body">
+            <h3>SIMS – Anantapur Main Campus</h3>
+            <p><i class="fas fa-map-marker-alt"></i> NH-44, Anantapur, AP – 515001</p>
+            <a href="https://maps.google.com" target="_blank" class="directions-link" id="dir-main"><i class="fas fa-directions"></i> Get Directions</a>
+          </div>
+        </div>
+        <div class="hospital-card" id="hcard-city">
+          <div class="hospital-img">
+            <img src="assets/doctors-team.jpg" alt="SIMS - City Branch Anantapur" />
+          </div>
+          <div class="hospital-card-body">
+            <h3>SIMS – City Branch</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Gandhi Road, Anantapur, AP – 515001</p>
+            <a href="https://maps.google.com" target="_blank" class="directions-link" id="dir-city"><i class="fas fa-directions"></i> Get Directions</a>
+          </div>
+        </div>
+        <div class="hospital-card" id="hcard-dharmavaram">
+          <div class="hospital-img">
+            <img src="assets/hero-banner.jpg" alt="SIMS - Dharmavaram" />
+          </div>
+          <div class="hospital-card-body">
+            <h3>SIMS – Dharmavaram</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Main Road, Dharmavaram, AP – 515671</p>
+            <a href="https://maps.google.com" target="_blank" class="directions-link" id="dir-dharm"><i class="fas fa-directions"></i> Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       PROMO BANNER CARDS (3 large cards like Medicover)
+  ================================================ -->
+  <section class="promo-section" id="promo">
+    <div class="promo-inner">
+      <div class="promo-card promo-green" id="promo-healthcard">
+        <div class="promo-content">
+          <h3>Stay Protected, Stay Healthy</h3>
+          <p>Avail exclusive benefits, discounts on consultations, diagnostics, medicines and more with SIMS Health Card.</p>
+          <a href="#" class="btn-promo" id="btn-healthcard">Get Your Health Card Now! <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="promo-bg-icon"><i class="fas fa-id-card-alt"></i></div>
+      </div>
+      <div class="promo-card promo-blue" id="promo-homecare">
+        <div class="promo-content">
+          <h3>Home Care</h3>
+          <p>Professional nursing, physiotherapy, doctor visits, and diagnostic sample collection right at your doorstep.</p>
+          <a href="#home-care" class="btn-promo" id="btn-homecare">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="promo-bg-icon"><i class="fas fa-home"></i></div>
+      </div>
+      <div class="promo-card promo-teal" id="promo-opinion">
+        <div class="promo-content">
+          <h3>Considering treatment or surgery?</h3>
+          <p>Get an expert second opinion from our senior SIMS specialists before you decide on any treatment plan.</p>
+          <a href="#appointment" class="btn-promo" id="btn-opinion">Book an Appointment <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="promo-bg-icon"><i class="fas fa-user-md"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       APPOINTMENT BOOKING FORM
+  ================================================ -->
+  <section class="appointment-section" id="appointment">
+    <div class="appt-inner">
+      <div class="appt-left">
+        <h2 class="sec-title white">Book an Appointment</h2>
+        <p class="appt-sub">Our care team is here to help. Schedule a consultation with our expert specialists.</p>
+        <form class="appt-form" id="appointmentForm" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="appName">Full Name *</label>
+              <input type="text" id="appName" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="appPhone">Mobile Number *</label>
+              <input type="tel" id="appPhone" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="appSpecialty">Specialty *</label>
+              <select id="appSpecialty" required>
+                <option value="">Select Specialty</option>
+                <option>Cardiology</option>
+                <option>Neuro Sciences</option>
+                <option>Orthopedics</option>
+                <option>Gynecology &amp; Obstetrics</option>
+                <option>Pediatrics</option>
+                <option>Oncology</option>
+                <option>Gastroenterology</option>
+                <option>Urology</option>
+                <option>Nephrology</option>
+                <option>ENT</option>
+                <option>Ophthalmology</option>
+                <option>Dermatology</option>
+                <option>Pulmonology</option>
+                <option>Fertility</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="appDate">Preferred Date *</label>
+              <input type="date" id="appDate" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="appMessage">Brief Description (Optional)</label>
+            <textarea id="appMessage" rows="3" placeholder="Describe your symptoms or reason for visit..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <i class="fas fa-calendar-check"></i> Confirm Appointment
+          </button>
+          <p class="form-secure"><i class="fas fa-lock"></i> Your information is 100% secure</p>
+        </form>
+      </div>
+      <div class="appt-right">
+        <div class="appt-info-grid">
+          <div class="appt-info-card" id="ainfo-call">
+            <div class="ainfo-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 81849 45555</p>
+              <small>Available 24/7</small>
+            </div>
+          </div>
+          <div class="appt-info-card" id="ainfo-wa">
+            <div class="ainfo-icon wa"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>+91 81849 45555</p>
+              <small>Quick Response</small>
+            </div>
+          </div>
+          <div class="appt-info-card" id="ainfo-opd">
+            <div class="ainfo-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>OPD Hours</h4>
+              <p>Mon–Sat: 8AM–8PM</p>
+              <small>Sunday: 9AM–2PM</small>
+            </div>
+          </div>
+          <div class="appt-info-card emergency" id="ainfo-emg">
+            <div class="ainfo-icon"><i class="fas fa-ambulance"></i></div>
+            <div>
+              <h4>Emergency</h4>
+              <p>24/7 Care Available</p>
+              <small>Call 108 or +91 81849 45500</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       TESTIMONIALS
+  ================================================ -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="testimonials-inner">
+      <div class="sec-header center">
+        <h2 class="sec-title">Testimonials</h2>
+        <p class="sec-sub">What our patients say about their experience at SIMS</p>
+      </div>
+      <div class="testimonials-slider-wrap" id="testimonialsWrap">
+        <div class="t-track" id="tTrack">
+          <div class="t-card" id="test-1">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"I was diagnosed with a complex cardiac block and the SIMS cardiac team performed a life-saving bypass surgery. The doctors and nursing staff were incredibly caring. I'm back to my normal daily routine — all thanks to SIMS Hospital, Anantapur."</p>
+            <div class="t-author">
+              <div class="t-avatar ta1">SR</div>
+              <div class="t-author-info">
+                <strong>Suresh Reddy</strong>
+                <span>Cardiac Bypass Patient</span>
+                <span class="t-loc"><i class="fas fa-map-marker-alt"></i> Anantapur</span>
+                <div class="t-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="t-card" id="test-2">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"After a road accident, I was rushed to SIMS Emergency. The trauma team was exceptional — swift, efficient, and professional. My recovery was faster than expected. SIMS gave me a second chance at life. I am forever grateful to the entire team."</p>
+            <div class="t-author">
+              <div class="t-avatar ta2">KP</div>
+              <div class="t-author-info">
+                <strong>Kavitha Prasad</strong>
+                <span>Trauma Patient</span>
+                <span class="t-loc"><i class="fas fa-map-marker-alt"></i> Kurnool</span>
+                <div class="t-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="t-card" id="test-3">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"We came from a small village near Guntakal for my mother's kidney dialysis. SIMS not only provided outstanding medical care but also helped us navigate financial assistance. The entire staff treated us like family. Truly a noble institution."</p>
+            <div class="t-author">
+              <div class="t-avatar ta3">RN</div>
+              <div class="t-author-info">
+                <strong>Ramu Naidu</strong>
+                <span>Nephrology Patient's Son</span>
+                <span class="t-loc"><i class="fas fa-map-marker-alt"></i> Guntakal</span>
+                <div class="t-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="t-card" id="test-4">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"Dr. Lakshmi Devi delivered my baby at SIMS and the experience was absolutely wonderful. The maternity ward was clean, comfortable, and the nursing staff was so supportive throughout labour. I felt safe and cared for at every step. Highly recommended!"</p>
+            <div class="t-author">
+              <div class="t-avatar ta4">AK</div>
+              <div class="t-author-info">
+                <strong>Ananya Krishnamurthy</strong>
+                <span>Maternity Patient</span>
+                <span class="t-loc"><i class="fas fa-map-marker-alt"></i> Hindupur</span>
+                <div class="t-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="t-card" id="test-5">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"After years of failed fertility treatments elsewhere, we trusted SIMS Fertility Centre. Their IVF team was knowledgeable, compassionate, and guided us through each step. Today we are blessed with twins! SIMS made our dream come true."</p>
+            <div class="t-author">
+              <div class="t-avatar ta5">PP</div>
+              <div class="t-author-info">
+                <strong>Padmavathi &amp; Prasad</strong>
+                <span>IVF Success Patients</span>
+                <span class="t-loc"><i class="fas fa-map-marker-alt"></i> Anantapur</span>
+                <div class="t-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="t-controls">
+        <button class="t-btn" id="tPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <div class="t-dots" id="tDots">
+          <span class="t-dot active" data-i="0"></span>
+          <span class="t-dot" data-i="1"></span>
+          <span class="t-dot" data-i="2"></span>
+        </div>
+        <button class="t-btn" id="tNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       DOCTORS SECTION
+  ================================================ -->
+  <section class="doctors-section" id="doctors">
+    <div class="doctors-inner">
+      <div class="sec-header center">
+        <h2 class="sec-title">Meet Our Specialist Doctors</h2>
+        <p class="sec-sub">Highly qualified doctors dedicated to delivering the best healthcare outcomes</p>
+      </div>
+      <div class="doctors-grid">
+        <div class="doc-card" id="doc-1">
+          <div class="doc-img doc-img-1"><i class="fas fa-user-md"></i></div>
+          <div class="doc-body">
+            <span class="doc-spec">Cardiology</span>
+            <h3>Dr. Rajesh Kumar</h3>
+            <p>MBBS, MD, DM Cardiology</p>
+            <div class="doc-exp"><i class="fas fa-briefcase-medical"></i> 20+ Years</div>
+            <div class="doc-rating"><i class="fas fa-star"></i> 4.9 &nbsp; <span>(238 reviews)</span></div>
+            <a href="#appointment" class="btn-doc-appt">Book Appointment</a>
+          </div>
+        </div>
+        <div class="doc-card" id="doc-2">
+          <div class="doc-img doc-img-2"><i class="fas fa-user-md"></i></div>
+          <div class="doc-body">
+            <span class="doc-spec">Neuro Sciences</span>
+            <h3>Dr. Priya Sharma</h3>
+            <p>MBBS, MD, DM Neurology</p>
+            <div class="doc-exp"><i class="fas fa-briefcase-medical"></i> 15+ Years</div>
+            <div class="doc-rating"><i class="fas fa-star"></i> 4.8 &nbsp; <span>(192 reviews)</span></div>
+            <a href="#appointment" class="btn-doc-appt">Book Appointment</a>
+          </div>
+        </div>
+        <div class="doc-card" id="doc-3">
+          <div class="doc-img doc-img-3"><i class="fas fa-user-md"></i></div>
+          <div class="doc-body">
+            <span class="doc-spec">Orthopedics</span>
+            <h3>Dr. Venkat Rao</h3>
+            <p>MBBS, MS Orthopedics</p>
+            <div class="doc-exp"><i class="fas fa-briefcase-medical"></i> 18+ Years</div>
+            <div class="doc-rating"><i class="fas fa-star"></i> 4.7 &nbsp; <span>(175 reviews)</span></div>
+            <a href="#appointment" class="btn-doc-appt">Book Appointment</a>
+          </div>
+        </div>
+        <div class="doc-card" id="doc-4">
+          <div class="doc-img doc-img-4"><i class="fas fa-user-md"></i></div>
+          <div class="doc-body">
+            <span class="doc-spec">Gynecology</span>
+            <h3>Dr. Lakshmi Devi</h3>
+            <p>MBBS, MS Gynecology &amp; Obs</p>
+            <div class="doc-exp"><i class="fas fa-briefcase-medical"></i> 22+ Years</div>
+            <div class="doc-rating"><i class="fas fa-star"></i> 4.9 &nbsp; <span>(310 reviews)</span></div>
+            <a href="#appointment" class="btn-doc-appt">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+      <div class="sec-footer">
+        <a href="#doctors" class="btn-outline-primary" id="viewAllDocs">View All Doctors <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER (Dark Blue – 5 columns like Medicover)
+  ================================================ -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand-col">
+        <div class="footer-logo">
+          <img src="sims-logo.jpeg" alt="Sainath Institute of Medical Sciences" class="footer-logo-img">
+        </div>
+        <p class="footer-tagline">Caring for your health is all we do</p>
+        <p class="footer-desc">Sainath Institute of Medical Sciences is the region's most trusted multispecialty hospital, serving Anantapur and surrounding areas since 1999 with compassion and excellence.</p>
+        <div class="footer-contacts">
+          <a href="tel:+918184945555"><i class="fas fa-phone"></i> +91 81849 45555</a>
+          <a href="mailto:info@simsanantapur.com"><i class="fas fa-envelope"></i> info@simsanantapur.com</a>
+          <a href="https://wa.me/918184945555"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="footer-apps">
+          <a href="#" class="app-btn" id="gplay"><i class="fab fa-google-play"></i><span>Get it on<strong>Google Play</strong></span></a>
+          <a href="#" class="app-btn" id="appstore"><i class="fab fa-apple"></i><span>Download on<strong>App Store</strong></span></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Patients</h4>
+        <ul>
+          <li><a href="#doctors">Find a Doctor</a></li>
+          <li><a href="#">Surgery Cost</a></li>
+          <li><a href="#checkups">Health Checkups</a></li>
+          <li><a href="#">Insurance</a></li>
+          <li><a href="#">Reports Online</a></li>
+          <li><a href="#">Health Card</a></li>
+          <li><a href="#">Feedback</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About SIMS</a></li>
+          <li><a href="#">Leadership</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Site Map</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#appointment">Book Appointment</a></li>
+          <li><a href="#">Diagnostics</a></li>
+          <li><a href="#">Blogs &amp; Health Tips</a></li>
+          <li><a href="#">BMI Calculator</a></li>
+          <li><a href="#">Drug Interaction</a></li>
+          <li><a href="#home-care">Home Care</a></li>
+          <li><a href="#opinion">Second Opinion</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Specialties</h4>
+        <ul>
+          <li><a href="#">Cardiology</a></li>
+          <li><a href="#">Neuro Sciences</a></li>
+          <li><a href="#">Orthopedics</a></li>
+          <li><a href="#">Gastroenterology</a></li>
+          <li><a href="#">Oncology</a></li>
+          <li><a href="#">Gynecology</a></li>
+          <li><a href="#">Pediatrics</a></li>
+          <li><a href="#">Urology</a></li>
+          <li><a href="#">Nephrology</a></li>
+          <li><a href="#">Pulmonology</a></li>
+          <li><a href="#">ENT</a></li>
+          <li><a href="#">Ophthalmology</a></li>
+          <li><a href="#">Dermatology</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>Copyrights &copy; 2024 All Rights Reserved by Sainath Institute of Medical Sciences, Anantapur | Developed with <i class="fas fa-heart" style="color:#e53e3e"></i> for Better Healthcare</p>
+        <p><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms of Use</a> &nbsp;|&nbsp; <a href="#">Sitemap</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================
+       FLOATING STICKY SIDEBAR (Right edge – like Medicover)
+  ================================================ -->
+  <div class="sticky-sidebar" id="stickySidebar">
+    <a href="#appointment" class="sticky-item" id="sticky-appt" title="Book Appointment">
+      <i class="fas fa-calendar-check"></i>
+      <span>Appointment</span>
+    </a>
+    <a href="#opinion" class="sticky-item" id="sticky-opinion" title="Second Opinion">
+      <i class="fas fa-user-md"></i>
+      <span>2nd Opinion</span>
+    </a>
+    <a href="https://wa.me/918184945555" target="_blank" class="sticky-item sticky-wa" id="sticky-wa" title="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+      <span>WhatsApp</span>
+    </a>
+    <a href="#" class="sticky-item" id="sticky-search" title="Search">
+      <i class="fas fa-search"></i>
+      <span>Search</span>
+    </a>
+  </div>
+
+  <!-- ================================================
+       CALLBACK BUBBLE (bottom right – like Medicover)
+  ================================================ -->
+  <div class="callback-bubble" id="callbackBubble">
+    <div class="cb-text">
+      <strong>Feeling unwell?</strong><br>Request a callback!
+    </div>
+    <button class="cb-close" id="cbClose" aria-label="Close"><i class="fas fa-times"></i></button>
+  </div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal-bg" id="successModal">
+    <div class="modal-box">
+      <div class="modal-ico"><i class="fas fa-check-circle"></i></div>
+      <h3>Appointment Requested!</h3>
+      <p>Our care team will call you within 30 minutes to confirm your appointment details.</p>
+      <button class="btn-submit" id="modalOk">OK, Got it!</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
